@@ -120,6 +120,52 @@
       .hero { min-height:84vh; }
       .section { padding-top:65px; padding-bottom:65px; }
     }
+    /* Birthday photo gallery */
+.photo-gallery {
+  text-align: center;
+  padding: 90px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.photo-gallery h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 15px 0;
+  color: #e8c58a;
+}
+
+.photo-gallery p {
+  color: #d8c7c3;
+  margin-bottom: 35px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid rgba(232, 197, 138, 0.45);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.photo-grid img:hover {
+  transform: scale(1.025);
+}
+
+@media (max-width: 600px) {
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+}
   </style>
 </head>
 <body>
@@ -141,7 +187,18 @@
       <button class="button" id="openGift">Discover what's inside ✧</button>
       <div class="hint">P.S. You're allowed to be curious.</div>
     </section>
+<section class="photo-gallery" id="our-photos">
+  <div class="eyebrow">A few moments worth keeping</div>
+  <h2>Little pieces of us ♡</h2>
+  <p>Some memories deserve their own little corner.</p>
 
+  <div class="photo-grid">
+    <img src="images/WhatsApp Image 2026-12-25 at 8.11.58 PM (1).jpg" alt="A special memory">
+    <img src="images/WhatsApp Image 2026-12-25 at 8.11.58 PM (2).jpg" alt="A special memory">
+    <img src="images/WhatsApp Image 2026-12-25 at 8.11.58 PM.jpg" alt="A special memory">
+    <img src="images/WhatsApp Image 2026-12-25 at 8.11.59 PM.jpg" alt="A special memory">
+  </div>
+</section>
     <div id="surprise" class="hidden">
       <section class="section light fade-in">
         <div class="section-inner">
