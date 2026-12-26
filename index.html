@@ -318,7 +318,7 @@
   document.body.appendChild(spotifyApiScript);
 
   const playlistSection = document.querySelector('.music-box');
-  const musicStatus = document.getElementById('music-status');
+  const musicStatus = document.getElementById('music-status') || { textContent: '' };
   if ('IntersectionObserver' in window && playlistSection) {
     const playlistObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
